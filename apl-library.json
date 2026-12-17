@@ -1,0 +1,20 @@
+{
+  "name": "vise",
+  "package": "vise",
+  "version": "1.0.0",
+  "title": "مكتبة vise للغة APL",
+  "description": "مكتبة vise للغة APL. كلمات عربية للغة APL تلف حزمة vise.",
+  "entry": "vise_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "vise"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "vise"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-vise"
+}
